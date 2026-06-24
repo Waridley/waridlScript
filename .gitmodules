@@ -1,0 +1,3 @@
+[submodule "tree-sitter-waridlscript"]
+	path = tree-sitter-waridlscript
+	url = git@github.com:Waridley/tree-sitter-waridlscript.git

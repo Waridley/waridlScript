@@ -1,0 +1,15 @@
+[package]
+name = "waridlscript"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies.tree-sitter-waridlscript]
+path = "tree-sitter-waridlscript"
+
+[dependencies]
+anyhow = "1.0.102"
+clap = { version = "4.6.1", features = ["derive"] }
+clap-stdin = { version = "0.8.1", features = ["tokio"] }
+fearless_simd = "0.4.1"
+logos = "0.16.1"
+tokio = { version = "1.52.3", features = ["io-util", "macros", "rt", "rt-multi-thread"] }
